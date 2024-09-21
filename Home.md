@@ -9,13 +9,13 @@ This project aims to create a comprehensive build framework for automotive appli
 
 ### 1. Build System
 
-### 1. Core Services
+### 2. Core Services
 - **Communication Service**: Handles inter-process and network communication protocols specific to automotive systems.
 - **I/O Service**: Manages input/output operations for various automotive sensors and actuators.
 - **Cryptography Service**: Provides security features for data encryption and secure communication.
 - **Diagnostic Service**: Offers tools for system health monitoring and fault diagnosis.
 
-### 2. Testing Environment
+### 3. Testing Environment
 - **Static Analysis Framework**: For performing checks like MISRA compliance, Cyclomatic complexity on components and services.
 - **Unit Testing Framework**: For testing individual components.
 - **Functional Testing Framework**: For testing functionality of individual applications.
